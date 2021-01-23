@@ -15,4 +15,5 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |8|What is weight of match boxes| Matchboxes are round 35-40gms|
 |9|Maintenance of machine| Machine should be Easy to clean, parts must be easily detachable|
 |10|size of machine| The machine must fit in 1.5ft x 1.5ft x 1.5ft|
+|11|HH|HH|
 
