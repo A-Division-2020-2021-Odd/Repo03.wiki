@@ -25,3 +25,30 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |03|Number of boxes stacked in a day| Machine must stack around 5000 boxes in a day|
 |04|How many hours do you run the machine |The machine must around 5hours in a day|
 |05|How many years do you use this machine| The machine must be durable for 5years with zero maintenance|
+
+## 1.3 Basic needs of machine {According to a worker and client}
+|Sl.no| Basic needs from survey |Requirements|
+|-----|-------------------------|------------|
+|01|Weight of machine| Machine must be portable and light weight|
+|02|Coast| Machine must be less than Rs5000/-|
+|03| 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
