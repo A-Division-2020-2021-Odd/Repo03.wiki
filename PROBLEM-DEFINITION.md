@@ -24,14 +24,50 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |02|How many match boxes must be stacked in a minute| Machine must stack around 10boxes per minute|
 |03|Number of boxes stacked in a day| Machine must stack around 5000 boxes in a day|
 |04|How many hours do you run the machine |The machine must around 5hours in a day|
-|05|How many years do you use this machine| The machine must be durable for 5years with zero maintenance|
+|05|How many years do you use this machine| The machine must be durable for 5years with low maintenance|
+|06|Body of machine| Machine body must be hard and durable|
 
 ## 1.3 Basic needs of machine {According to a worker and client}
 |Sl.no| Basic needs from survey |Requirements|
 |-----|-------------------------|------------|
-|01|Weight of machine| Machine must be portable and light weight|
-|02|Coast| Machine must be less than Rs5000/-|
-|03| 
+|01| Type of machine| Semi automatic machine|
+|02|Weight of machine| Machine must be portable and light weight|
+|03|Coast| Machine must be less than Rs5000/-|
+|04| Durability| Machine must be durable for 5years with daily work of 5hours ,with low maintenance|
+|05|Body of machine| Hard and durable|
+|06|Boxes to be stacked|10boxes per minute|
+|07|Way of stacking| Boxes must be stacked in 2x3 manner|
+|08|Placing of stack |Stacked boxes must be placed in a large box|
+|09|Notification|After each stacking it must give a beep sound|
+
+
+## 1.4 Objectives of project:-
+
+|Sl.no |List of objectives|
+|------|-----------------|
+|01|Machine must be light weight|
+|02|Maintainance must be easy|
+|03|Parts should be easily detachable|
+|04|Requirement of Machine to be durable and maintenance free|
+
+## 1.5 Constraints of project:-
+|Sl.no| List of constraints|
+|-----|--------------------|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
