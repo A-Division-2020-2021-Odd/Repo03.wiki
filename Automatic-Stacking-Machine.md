@@ -1,6 +1,8 @@
 # WELCOME TO ENGINNERING EXPLORATION PROJECT
+## PROJECT NAME : AUTOMATIC STACKING MACHINE
+## TEAM NUMBER : 03
 
-##  **Student Information**
+###  **Student Information**
 
 |S.No|Roll Number|Name of Student|USN Number|
 |----|-----------|---------------|----------|
