@@ -2,7 +2,7 @@
 ## PROJECT NAME : AUTOMATIC STACKING MACHINE
 ## TEAM NUMBER : 03
 
-###  **Student Information**
+### PARTICIPANTS
 
 |S.No|Roll Number|Name of Student|USN Number|
 |----|-----------|---------------|----------|
