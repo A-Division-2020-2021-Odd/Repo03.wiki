@@ -1,4 +1,4 @@
-# **Student information**
+# **Student Information**
 
 |S.No|Roll Number|Name of Student|USN Number|
 |----|-----------|---------------|----------|
