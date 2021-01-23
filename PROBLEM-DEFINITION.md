@@ -17,6 +17,8 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |10|size of machine| The machine must fit in 1.5ft x 1.5ft x 1.5ft|
 |11|what must be the notification after stacking| It must give a beep after each stack|
 
+
+
 ### 1.2 Question and answers with respect to owner(client)
 |Sl.no| Questions| Answers|
 |-----|---------|-------|
@@ -26,6 +28,8 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |04|How many hours do you run the machine |The machine must around 5hours in a day|
 |05|How many years do you use this machine| The machine must be durable for 5years with low maintenance|
 |06|Body of machine| Machine body must be hard and durable|
+
+
 
 ## 1.3 Basic needs of machine {According to a worker and client}
 |Sl.no| Basic needs from survey |Requirements|
@@ -41,6 +45,8 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |09|Notification|After each stacking it must give a beep sound|
 
 
+
+
 ## 1.4 Objectives of project:-
 
 |Sl.no |List of objectives|
@@ -49,6 +55,7 @@ A small scale matchbox industry owner need a automatic stacking machine which co
 |02|Maintainance must be easy|
 |03|Parts should be easily detachable|
 |04|Requirement of Machine to be durable and maintenance free|
+
 
 ## 1.5 Constraints of project:-
 |Sl.no| List of constraints|
