@@ -20,3 +20,10 @@
 
 ![](https://www.materialhandling247.com/images/product/MHPN1410_PackExpo-vongal_WEB.jpg)
 ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
+
+## 1.3 Escapement Conveyor and Stacking:-
+|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|01|Conveyor Belt:The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.| Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
+
+
