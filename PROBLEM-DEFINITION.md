@@ -5,7 +5,7 @@ A small scale matchbox industry owner needs a automatic stacking machine which c
 ### 1.1 Question and answers with respect to a worker.
 |Sl.no|     Questions      |        Answers|
 |-----|--------------------|---------------|
-|1|How should the machine start| It must start by a button{According to user}|
+|1|How should the machine start| It must start by a button(According to user)|
 |2|Machine should be portable or fixed| Machine should be portable|
 |3|What should be the weight of Machine| It must be around 5kg|
 |4|Number of boxes stacked at a time| Machine should stack 6 boxes at a time|
