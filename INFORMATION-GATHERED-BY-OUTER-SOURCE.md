@@ -19,4 +19,4 @@
 
 
 ![](https://www.materialhandling247.com/images/product/MHPN1410_PackExpo-vongal_WEB.jpg)
-            ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
+![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
