@@ -22,7 +22,7 @@ A small scale matchbox industry owner needs a automatic stacking machine which c
 ### 1.2 Question and answers with respect to owner(client)
 |Sl.no| Questions| Answers|
 |-----|---------|-------|
-|01|Coast of Machine| Machine must cost around Rs5000/-|
+|01|Coast of Machine| Machine must cost around Rs4000/-|
 |02|How many match boxes must be stacked in a minute| Machine must stack around 10boxes per minute|
 |03|Number of boxes stacked in a day| Machine must stack around 5000 boxes in a day|
 |04|How many hours do you run the machine |The machine must around 5hours in a day|
