@@ -1,6 +1,6 @@
 # 1. Problem definition.
 ## Need statement:
-A small scale matchbox industry owner need a automatic stacking machine which could stack the matchboxes in a particular row and column.
+A small scale matchbox industry owner needs a automatic stacking machine which could stack the matchboxes in a particular rows and columns.
 
 ### 1.1 Question and answers with respect to a worker.
 |Sl.no|     Questions      |        Answers|
