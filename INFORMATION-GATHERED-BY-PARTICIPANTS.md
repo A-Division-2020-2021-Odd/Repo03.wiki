@@ -14,7 +14,11 @@
 |01|Conveyor Belt:- The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.|Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
 |02|Sensors:Sensor are the devices that respond to some type of input from the physical environment| |Sensor|It detect the limit of stacking and move on to the next conveyor belt.|
 |03|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
-|04|
+|04|Stop gate :-It usually stops the object from moving further|A metallic bar(stop gate)|Sensor|It helps to arrange the objects in a manner.|
+
+
+
+
  
 
 
