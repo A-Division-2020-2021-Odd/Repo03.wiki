@@ -1,4 +1,4 @@
-# INFORMATION GATHERED ABOUT PROJECT BY Outer sources
+# INFORMATION GATHERED ABOUT PROJECT By Outer sources
 ## Information gathered by Rahul M Gondkar(Roll no:122)
 |Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
