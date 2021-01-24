@@ -1,5 +1,5 @@
 # INFORMATION GATHERED ABOUT PROJECT By Outer sources
-## Information gathered by Rahul M Gondkar(Roll no:122)
+## 1.1 Forklift:-
 |Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|This is mini version of Forklift used in Industries. It Lifts the objects with the trunk having in front of it, it moves upwards and downwards with objects and help to place the objects at any height. And as it is having wheels it can place the objects at any location|4x Motor, 4x Wheel,2x Small H-Bridge L298N, 11x4 mm Bearing,15x15mmSquare aluminium tube10mm Round aluminium tube, GT2 Belt approx. 40cm|Arduino Mega, LED strip, Bluetooth module: HC-05, 7.4V LiPo Battery, 2x Small Servo SG90|Used to place objects on one another at any place and at any height|
@@ -8,19 +8,15 @@
 
 
 
-## Information gathered by Murughendra G Hiremath(Roll no:137)
+## 1.2 Automatic case palletizer:-
 |Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|Conveyor Belt:- The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.|Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
 |02|Sensors:Sensor are the devices that respond to some type of input from the physical environment| |Sensor|It detect the limit of stacking and move on to the next conveyor belt.|
 |03|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
 |04|Stop gate :-It usually stops the object from moving further|A metallic bar(stop gate)|Sensor|It helps to arrange the objects in a manner.|
+|05|Slide plates:These are the plates which opens out to move the objects further.|Two side by side plates.|Automatic sensor which removes the plate by sensing objects on it|It allows the arranged object to stack on each other.|
 
 
-
-
- 
-
-
-
-
+![](https://www.materialhandling247.com/images/product/MHPN1410_PackExpo-vongal_WEB.jpg)
+            ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
