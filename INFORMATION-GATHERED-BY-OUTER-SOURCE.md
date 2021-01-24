@@ -25,5 +25,11 @@
 |Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|Conveyor Belt:The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.| Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
+|02|Rotor:Machine which posses rotatory motion|Rotating spokate with 2-3 teeths on it & a chain|Speed controller to rotate the motor|It contain large teeths in it which help to arrange the objects vertically.It convert the objects moving horzontally into vertically|
+|03|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
+
+![](https://i.ytimg.com/vi/VtVTSCbXVhE/hqdefault.jpg)
+
+
 
 
