@@ -30,6 +30,11 @@
 
 ![](https://i.ytimg.com/vi/VtVTSCbXVhE/hqdefault.jpg)
 
+## 1.4 Robotic Arm:-
+|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|01|
+
 
 
 
