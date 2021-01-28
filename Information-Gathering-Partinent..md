@@ -1,4 +1,9 @@
 # INFORMATION GATHERING
+## Need statement:
+A small scale matchbox industry owner is planning to Expanded his business, so he requires a machine which would stack and pack the matchboxes in a short interval of time.
+## INTRODUCTION:-
+
+
 ## 1.1 Forklift:-
 |Sl.no| Website Links| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|--------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
