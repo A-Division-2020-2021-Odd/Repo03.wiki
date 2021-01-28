@@ -1,40 +1,40 @@
 # INFORMATION GATHERING
 ## 1.1 Forklift:-
-|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
-|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
-|01|This is mini version of Forklift used in Industries. It Lifts the objects with the trunk having in front of it, it moves upwards and downwards with objects and help to place the objects at any height. And as it is having wheels it can place the objects at any location|4x Motor, 4x Wheel,2x Small H-Bridge L298N, 11x4 mm Bearing,15x15mmSquare aluminium tube10mm Round aluminium tube, GT2 Belt approx. 40cm|Arduino Mega, LED strip, Bluetooth module: HC-05, 7.4V LiPo Battery, 2x Small Servo SG90|Used to place objects on one another at any place and at any height|
-|02|This is a Bluetooth controlled Hydraulic as well as electric based project and help in stacking objects easily|4x 300 rpm geared motor, 10ml syringes, 4x wheels for geared motor, pipes, nuts and bolts|Arduino Uno, Bluetooth module, L298N Dual H bridge,LED Lights, batteries, Breadboard|This hydraulic as well as electric machine helps in the stacking of objects with weight and this can be control by Bluetooth|
-|03|This is a model of the crane which stacks objects using a frame and it is a wireless machine which makes it very clean model and this can be used only stack on one another only|A frame in which crane moves, Motors which help in horizontal and vertical movement, J channels for grip to hold the object|IR sensors, Arduino, Servo motors, IR transmitters, Bluetooth module, batteries|This machine is used to stack objects on top of other but it cannot stack side by side|
+|Sl.no| Website Links| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|--------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|01|httpss//  |This is mini version of Forklift used in Industries. It Lifts the objects with the trunk having in front of it, it moves upwards and downwards with objects and help to place the objects at any height. And as it is having wheels it can place the objects at any location|4x Motor, 4x Wheel,2x Small H-Bridge L298N, 11x4 mm Bearing,15x15mmSquare aluminium tube10mm Round aluminium tube, GT2 Belt approx. 40cm|Arduino Mega, LED strip, Bluetooth module: HC-05, 7.4V LiPo Battery, 2x Small Servo SG90|Used to place objects on one another at any place and at any height|
+|02|htppss// |This is a Bluetooth controlled Hydraulic as well as electric based project and help in stacking objects easily|4x 300 rpm geared motor, 10ml syringes, 4x wheels for geared motor, pipes, nuts and bolts|Arduino Uno, Bluetooth module, L298N Dual H bridge,LED Lights, batteries, Breadboard|This hydraulic as well as electric machine helps in the stacking of objects with weight and this can be control by Bluetooth|
+|03|htppss//|This is a model of the crane which stacks objects using a frame and it is a wireless machine which makes it very clean model and this can be used only stack on one another only|A frame in which crane moves, Motors which help in horizontal and vertical movement, J channels for grip to hold the object|IR sensors, Arduino, Servo motors, IR transmitters, Bluetooth module, batteries|This machine is used to stack objects on top of other but it cannot stack side by side|
 
 ![](https://user-images.githubusercontent.com/76844703/106166186-ea1ff280-61b1-11eb-95d8-9137fbb98b82.PNG)
 
 
 
 ## 1.2 Automatic case palletizer:-
-|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
-|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
-|01|Conveyor Belt:- The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.|Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
-|02|Sensors:Sensor are the devices that respond to some type of input from the physical environment| |Sensor|It detect the limit of stacking and move on to the next conveyor belt.|
-|03|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
-|04|Stop gate :-It usually stops the object from moving further|A metallic bar(stop gate)|Sensor|It helps to arrange the objects in a manner.|
-|05|Slide plates:These are the plates which opens out to move the objects further.|Two side by side plates.|Automatic sensor which removes the plate by sensing objects on it|It allows the arranged object to stack on each other.|
+|Sl.no|website link| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|01|htppss//|Conveyor Belt:- The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.|Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
+|02|htppss//|Sensors:Sensor are the devices that respond to some type of input from the physical environment| |Sensor|It detect the limit of stacking and move on to the next conveyor belt.|
+|03|htppss|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
+|04|htppss|Stop gate :-It usually stops the object from moving further|A metallic bar(stop gate)|Sensor|It helps to arrange the objects in a manner.|
+|05|htppss|Slide plates:These are the plates which opens out to move the objects further.|Two side by side plates.|Automatic sensor which removes the plate by sensing objects on it|It allows the arranged object to stack on each other.|
 
 
 ![](https://www.materialhandling247.com/images/product/MHPN1410_PackExpo-vongal_WEB.jpg)
 ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
 
 ## 1.3 Escapement Conveyor and Stacking:-
-|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
-|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
-|01|Conveyor Belt:The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.| Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
-|02|Rotor:Machine which posses rotatory motion|Rotating spokate with 2-3 teeths on it & a chain|Speed controller to rotate the motor|It contain large teeths in it which help to arrange the objects vertically.It convert the objects moving horzontally into vertically|
-|03|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
+|Sl.no|website link| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|01|htppss//|Conveyor Belt:The conveyor belt works by using motors and belt, It consist a set of motors & a belt which help the objects to move from one side to other side.|Motors & Bearings.| Speed controller for conveyor belt|This helps to move the desired objects from one side to other side of belt (Depends on length of belt)|
+|02|htppss//|Rotor:Machine which posses rotatory motion|Rotating spokate with 2-3 teeths on it & a chain|Speed controller to rotate the motor|It contain large teeths in it which help to arrange the objects vertically.It convert the objects moving horzontally into vertically|
+|03|htppss//|Heavy duty rake arm:- It usually pushes objects towards sliding gate|Shaft for to and fro motion|Time Controller|It helps to arrange in a right manner|
 
 ![](https://i.ytimg.com/vi/VtVTSCbXVhE/hqdefault.jpg)
 
 ## 1.4 Robotic Arm:-
-|Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
-|-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
+|Sl.no|Website link| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
+|-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|
 
 
