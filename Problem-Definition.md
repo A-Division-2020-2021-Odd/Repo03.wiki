@@ -3,8 +3,8 @@
 A small scale matchbox industry owner needs a automatic stacking machine which could stack the matchboxes in a particular rows and columns.
 
 ### 1.1 Question and answers with respect to a worker.
-|Sl.no|     Questions      |        Answers|
-|-----|--------------------|---------------|
+|Sl.no|     Questions      |        Answers|Obj|Cons|Fun|
+|-----|--------------------|---------------|---|----|---|
 |1|How should the machine start| It must start by a button(According to user)|
 |2|Machine should be portable or fixed| Machine should be portable|
 |3|What should be the weight of Machine| It must be around 5kg|
@@ -20,8 +20,8 @@ A small scale matchbox industry owner needs a automatic stacking machine which c
 
 
 ### 1.2 Question and answers with respect to owner(client)
-|Sl.no| Questions| Answers|
-|-----|---------|-------|
+|Sl.no| Questions| Answers|Obj|Cons|Fun|
+|-----|---------|---------|---|----|---|
 |01|Coast of Machine| Machine must cost around Rs4000/-|
 |02|How many match boxes must be stacked in a minute| Machine must stack around 10boxes per minute|
 |03|Number of boxes stacked in a day| Machine must stack around 1000 boxes in a day|
@@ -32,8 +32,8 @@ A small scale matchbox industry owner needs a automatic stacking machine which c
 
 
 ## 1.3 Basic needs of machine {According to a worker and client}
-|Sl.no| Basic needs from survey |Requirements|
-|-----|-------------------------|------------|
+|Sl.no| Basic needs from survey |Requirements|Obj|Cons|Fun|
+|-----|-------------------------|------------|---|----|---|
 |01| Type of machine| Semi automatic machine|
 |02|Weight of machine| Machine must be portable and light weight|
 |03|Coast| Machine must be less than Rs4000/-|
