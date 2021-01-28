@@ -1,4 +1,4 @@
-# INFORMATION GATHERED ABOUT PROJECT By Outer sources
+# INFORMATION GATHERING
 ## 1.1 Forklift:-
 |Sl.no| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
