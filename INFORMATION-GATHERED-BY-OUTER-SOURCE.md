@@ -5,7 +5,9 @@
 |01|This is mini version of Forklift used in Industries. It Lifts the objects with the trunk having in front of it, it moves upwards and downwards with objects and help to place the objects at any height. And as it is having wheels it can place the objects at any location|4x Motor, 4x Wheel,2x Small H-Bridge L298N, 11x4 mm Bearing,15x15mmSquare aluminium tube10mm Round aluminium tube, GT2 Belt approx. 40cm|Arduino Mega, LED strip, Bluetooth module: HC-05, 7.4V LiPo Battery, 2x Small Servo SG90|Used to place objects on one another at any place and at any height|
 |02|This is a Bluetooth controlled Hydraulic as well as electric based project and help in stacking objects easily|4x 300 rpm geared motor, 10ml syringes, 4x wheels for geared motor, pipes, nuts and bolts|Arduino Uno, Bluetooth module, L298N Dual H bridge,LED Lights, batteries, Breadboard|This hydraulic as well as electric machine helps in the stacking of objects with weight and this can be control by Bluetooth|
 |03|This is a model of the crane which stacks objects using a frame and it is a wireless machine which makes it very clean model and this can be used only stack on one another only|A frame in which crane moves, Motors which help in horizontal and vertical movement, J channels for grip to hold the object|IR sensors, Arduino, Servo motors, IR transmitters, Bluetooth module, batteries|This machine is used to stack objects on top of other but it cannot stack side by side|
-![](https://user-images.githubusercontent.com/76844703/106165724-649c4280-61b1-11eb-9ead-27827a51c65a.PNG)
+
+![](https://user-images.githubusercontent.com/76844703/106166186-ea1ff280-61b1-11eb-95d8-9137fbb98b82.PNG)
+
 
 
 ## 1.2 Automatic case palletizer:-
