@@ -10,4 +10,4 @@
 |7|Reset the machine to initial position.|
 |8|Arrange the boxes in Rows and Columns.|
 |9|Count and display the number of boxes stacked.|
-|10|Put them in a larger tray.|
+|10|Put them in a larger Box.|
