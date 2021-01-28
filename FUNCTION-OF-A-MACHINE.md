@@ -2,12 +2,12 @@
 |S.No|Functions|
 |----|---------|
 |1|Machine on/off.|
-|2|Bring boxes near the machine.|
-|3|Hold the boxes.|
+|2|Box Movement.|
+|3|Hold boxes.|
 |4|Stop the Boxes when the row is filled.|
 |5|Indicate the process completion.|
-|6|Shift the boxes to another position.|
+|6|Move the boxes to stacking section.|
 |7|Reset the machine to initial position.|
 |8|Arrange the boxes in Rows and Columns.|
-|9|Count and display the number of boxes stacked.|
-|10|Put them in a larger Box.|
+|9|Count the number of boxes stacked.|
+|10|Shift them to a large box.|
