@@ -3,7 +3,7 @@
 
 |Sl.no |List of objectives| User Group| Common, Unique or Contradictory |
 |------|------------------|-----------|---------------------|
-|01|Machine must be light weight|| Unique|
+|01|Machine must be light weight| Workers| Unique|
 |02|Maintenance must be easy| |Unique|
 |03|Parts should be easily detachable| |Unique|
 |04|Requirement of Machine to be durable and maintenance free| |Unique|
