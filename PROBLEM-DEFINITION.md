@@ -44,35 +44,6 @@
 
 
 
-## 1.4 Objectives of project:-
-
-|Sl.no |List of objectives|
-|------|-----------------|
-|01|Machine must be light weight|
-|02|Maintenance must be easy|
-|03|Parts should be easily detachable|
-|04|Requirement of Machine to be durable and maintenance free|
-
-
-## 1.5 Constraints of project:-
-|Sl.no| List of constraints|
-|-----|--------------------|
-|01|Size of the machine should be 1.5x1.5x1.5 foots|
-|02|Weight of the machine should not exceed 5 kg|
-|03|Weight of the product to be lifted is 50 grams|
-|04|At least 9 boxes should be stacked in a minute|
-|05|The Cost of the machine should not exceed Rs.4000/-|
-|06|The machine should be able to stack the boxes of dimensions 5x4x1 cm|
-
-
-## 1.6 Functions of the project:-
-|Sl.no| List of Functions|
-|-----|------------------|
-|01|The machine is fully automatic|
-|02|The system should alert the user after each stack|
-|03|The stacked objects must be placed in a larger box|
-|04|The stacking should be done in 3 Rows and 2 Columns|
-
 ## **Final Problem Definition**
 
 ### Objective
