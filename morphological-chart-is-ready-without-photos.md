@@ -1,3 +1,4 @@
+## **I'll add the photos tomorrow**
 |Sub-Functions|Functions|Means 1|Means 2|Means 3|Means 4|
 |-------------|---------|-------|-------|-------|-------|
 |*|BOX(Movement)|Conveyor Belt|Roller Conveyor|Mechanical Push|Heavy Duty Rake Arm|
