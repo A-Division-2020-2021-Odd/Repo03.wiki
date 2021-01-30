@@ -42,6 +42,20 @@ Arranging objects in a order,
 |-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|htt|Stack is a component of most software programs, even when the software used is not strictly a stack machine, a hardware stack machine might more closely mimic the inner workings of its programs   processor registers have a high thermal cost, and a stack machine might claim higher energy effciency|  |Actuators ,sensors|Stacking machine lifts the object and places it one above the other.It can lift objects like boxes, plates|
 
+## 1.5 Scotch yoke mechanism:-
+|Sl.no|Website link| Solutions and state of working principle| List of mechanical components| List of electronic components| Function of the product|
+|-----|------------|-----------------------------------------|------------------------------|------------------------------|------------------------|
+|01|https://youtube/5phffTgV5DI|Here stacking is done based on the scotch yoke mechanism where the rotational motion is converted into linear motion.  the slider which is in linear motion is used to stack the containers one inside the other by pushing the containers once they move towards it through the conveyer belt .|Conveyor belt, scotch yoke system, slides.| Tactile sensors, actuators.|Stack small containers  or buckets into a pile of desired number|
+
+## 1.6 Starwheel Upenders:-
+|Sl.no|Website link| Solutions and state of working principle| List of mechanical components| List of electronic components| Function of the product|
+|-----|------------|-----------------------------------------|------------------------------|------------------------------|------------------------|
+|01|https://www.multi-conveyor.com/packaging-solutions/orientation-starwheels-upenders|A conveyor belt containing Starwheel upenders are used to align the products moving on the conveyers in the desired position like stand up or laydown position. This is helpful in stacking boxes or cartons or DVDs|Conveyorbelt, starwheel ,  slides.| Sensors,actuator|Stack cartons, boxes, cans, DVDs in a required angle |
+
+
+
+
+ 
 
 
 
