@@ -26,9 +26,9 @@
 |05|How many years do you use this machine?| The machine must be durable with low maintenance|**✓**|
 |06|Body of machine| Machine body must be hard and durable and look good|**✓**|
 
+## CONSOLIDATION OF OBJECTIVES,CONSTRAINTS&FUNCTIONS:--
 
-
-## 1.4 Objectives of project:-
+## 1.3 Objectives of project:-
 
 |Sl.no |List of objectives| User Group| Common, Unique or Contradictory |
 |------|------------------|-----------|---------------------|
@@ -38,7 +38,7 @@
 |04|Requirement of Machine to be durable and maintenance free| Client |Unique|
 
 
-## 1.5 Constraints of project:-
+## 1.4 Constraints of project:-
 |Sl.no| List of constraints| User Group| Common, Unique or Contradictory|
 |-----|--------------------|-----------|------------------|
 |01|Size of the machine should be 1.5x1.5x1.5 foots| Workers |Unique|
@@ -50,7 +50,7 @@
 |07|Shape of the object is cuboid| Workers |Unique|
 
 
-## 1.6 Functions of the project:-
+## 1.5 Functions of the project:-
 |Sl.no| List of Functions| User Group| Common, Unique or Contradictory|
 |-----|------------------|-----------|---------------------|
 |01|The machine is fully automatic| Client |Unique|
