@@ -1,6 +1,6 @@
 ## Need statement:
 A small scale matchbox industry owner is planning to Expanded his business, so he requires a machine which would stack and pack the matchboxes in a short interval of time.
-## INTRODUCTION:-
+## INTRODUCTION:--
 
 
 
