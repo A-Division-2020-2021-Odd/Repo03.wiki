@@ -8,6 +8,7 @@ Design a machine for a matchbox industry Which can stack the matchbox in the req
 |Sl.no| Website Links| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|--------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|httpss//  |This is mini version of Forklift used in Industries. It Lifts the objects with the trunk having in front of it, it moves upwards and downwards with objects and help to place the objects at any height. And as it is having wheels it can place the objects at any location|4x Motor, 4x Wheel,2x Small H-Bridge L298N, 11x4 mm Bearing,15x15mmSquare aluminium tube10mm Round aluminium tube, GT2 Belt approx. 40cm|Arduino Mega, LED strip, Bluetooth module: HC-05, 7.4V LiPo Battery, 2x Small Servo SG90|Used to place objects on one another at any place and at any height|
+
 ![](https://user-images.githubusercontent.com/76844703/106166186-ea1ff280-61b1-11eb-95d8-9137fbb98b82.PNG)
 
 ### Hydraulic Arm
