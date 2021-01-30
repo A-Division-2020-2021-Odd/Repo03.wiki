@@ -62,7 +62,7 @@ Design a machine for a matchbox industry Which can stack the matchbox in the req
 |01|https://www.multi-conveyor.com/packaging-solutions/orientation-starwheels-upenders|A conveyor belt containing Starwheel upenders are used to align the products moving on the conveyers in the desired position like stand up or laydown position. This is helpful in stacking boxes or cartons or DVDs|Conveyorbelt, starwheel ,  slides.| Sensors,actuator|Stack cartons, boxes, cans, DVDs in a required angle |
 
 
-
+![2021-01-17 (4)](https://user-images.githubusercontent.com/76863877/106358641-7dccfc80-6333-11eb-9166-95b6ecc30e41.png)
 
  
 
