@@ -8,7 +8,7 @@
 |5|Indicate the process of completion.|
 |6|Move the boxes to stacking section.|
 |7|Reset the machine to initial position.|
-|8|Arrange the boxes in Rows and Columns.|
+|8|Arrange the boxes in Rows and Columns(2X3)|
 |9|Count the number of boxes stacked.|
 |10|Shift them to a large box.|
 # Function Tree
