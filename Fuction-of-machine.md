@@ -32,7 +32,7 @@
 |---------|--------|-------|-------|-------|
 |Move Boxes to stacking section| Conveyor Belt| Roller Conveyor| Mechanical push| Heavy duty rake arm|
 |Hold the Boxes| Mechanical arm| Rough Teeth| Grip Belt|
-|Collect the Boxes| Flipping plates|
+|Collect the Boxes| Sliding plates| |
 |Count number of boxes| Photo election sensor| Micro switches|
 |Stop the Boxes when row is filled| Flip on Mechanism| Stop gate mechanism| IR sensor/PIR sensor|
 |Arrange  boxes Row and column| Robotic Arm| Rotor | Box Turner|
