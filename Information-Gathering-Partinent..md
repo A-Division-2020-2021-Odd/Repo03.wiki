@@ -56,7 +56,7 @@ Design a machine for a matchbox industry Which can stack the matchbox in the req
 |-----|------------|-----------------------------------------|------------------------------|------------------------------|------------------------|
 |01|https://youtube/5phffTgV5DI|Here stacking is done based on the scotch yoke mechanism where the rotational motion is converted into linear motion.  the slider which is in linear motion is used to stack the containers one inside the other by pushing the containers once they move towards it through the conveyer belt .|Conveyor belt, scotch yoke system, slides.| Tactile sensors, actuators.|Stack small containers  or buckets into a pile of desired number|
 
-
+![2021-01-17 (2)](https://user-images.githubusercontent.com/76863877/106358761-2a0ee300-6334-11eb-8051-0ae144fbcf92.png)
 
 
 ## 1.6 Starwheel Upenders:-
