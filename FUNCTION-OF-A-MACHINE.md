@@ -17,7 +17,7 @@
 ![](https://user-images.githubusercontent.com/76863877/106349541-a550a480-62f4-11eb-81d7-e23ae93203d5.png)
 
 # SubSystem
-1. **Box Fetching Unit**
-2. **Box Stacking Unit**
-3. **User Interface Unit**
-4. **Casing**
+**1. Box Fetching Unit**
+**2. Box Stacking Unit**
+**3. User Interface Unit**
+**4. Casing**
