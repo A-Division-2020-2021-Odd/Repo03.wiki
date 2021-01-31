@@ -59,6 +59,8 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 |-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
 |01|htt|Stack is a component of most software programs, even when the software used is not strictly a stack machine, a hardware stack machine might more closely mimic the inner workings of its programs   processor registers have a high thermal cost, and a stack machine might claim higher energy effciency|  |Actuators ,sensors|Stacking machine lifts the object and places it one above the other.It can lift objects like boxes, plates|
 
+![](https://gwb.blob.core.windows.net/kobush/Windows-Live-Writer/91d8f576fc16_A0FD/Assem1_display_medium_2.jpg)
+
 ## 1.5 Scotch yoke mechanism:-
 |Sl.no|Website link| Solutions and state of working principle| List of mechanical components| List of electronic components| Function of the product|
 |-----|------------|-----------------------------------------|------------------------------|------------------------------|------------------------|
