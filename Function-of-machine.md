@@ -12,11 +12,11 @@
 |9|Count the number of boxes stacked.|
 |10|Shift them to a large box.|
 # Function Tree
-![FINAL FUNCTION TREE - Copy](https://user-images.githubusercontent.com/76863877/106359128-9d195900-6336-11eb-8f98-da134d32a446.png)
+
 
 # Function Clustering
-![FINAL FUNCTION TREE](https://user-images.githubusercontent.com/76863877/106359047-fb920780-6335-11eb-9f44-53207910cb11.png)
 
+![FINAL FUNCTION TREE EDIT](https://user-images.githubusercontent.com/76863877/106383628-255a3580-63ed-11eb-9dae-784a7ec5de05.png)
 
 # SubSystems
 **1. Box Fetching Unit**
