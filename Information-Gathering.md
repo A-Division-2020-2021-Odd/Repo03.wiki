@@ -43,7 +43,6 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 |05|htppss|Slide plates:These are the plates which opens out to move the objects further.|Two side by side plates.|Automatic sensor which removes the plate by sensing objects on it|It allows the arranged object to stack on each other.|
 
 
-![](https://www.materialhandling247.com/images/product/MHPN1410_PackExpo-vongal_WEB.jpg)
 ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
 
 ## 1.3 Escapement Conveyor and Stacking:-
