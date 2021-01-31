@@ -36,7 +36,7 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 ## 1.4 Automatic case palletizer:-
 |Sl.no|website link| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|------------|-----------------------------------------|------------------------------|-----------------------------|------------------------| 
-|04|https://youtu.be/NEh0qaMc6iA|A palletizer or palletizer is a machine which provides automatic means for stacking cases of goods or products onto a pallet.Manually placing boxes on pallets can be time consuming and expensive; it can also put unusual stress on workers. to make it easy the machine was discovered there are specific types of palletizers including the row-forming and column forming and even different orders| Heavy Duty Rake, conveyor Belt Arm,Stop Mechanism, sliding plates, Rollers| Sensors, Speed Controller for conveyor belt| The machine takes the object (boxes)and stack it an order|
+|04|https://youtu.be/NEh0qaMc6iA|A palletizer or palletizer is a machine which provides automatic means for stacking cases of goods or products onto a pallet.Manually placing boxes on pallets can be time consuming and expensive; it can also put unusual stress on workers. to make it easy the machine was discovered there are specific types of palletizers including the row-forming and column forming and even different orders| Heavy Duty Rake, conveyor Belt Arm,Stop Mechanism, sliding plates, Rollers| Sensors,IR transmitters, Speed Controller for conveyor belt| The machine takes the object (boxes)and stack it an order|
 
 
 ![](https://www.beveragepack.com/uploads/201817324/automatic-palletizer-machine57549252080.jpg)
