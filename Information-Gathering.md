@@ -19,11 +19,15 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 ### Hydraulic Arm
 |Sl.no| Website Links| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|--------------|-----------------------------------------|------------------------------|-----------------------------|------------------------|
-|02|htppss// |This is a Bluetooth controlled Hydraulic as well as electric based project and help in stacking objects easily|4x 300 rpm geared motor, 10ml syringes, 4x wheels for geared motor, pipes, nuts and bolts|Arduino Uno, Bluetooth module, L298N Dual H bridge,LED Lights, batteries, Breadboard|This hydraulic as well as electric machine helps in the stacking of objects with weight and this can be control by Bluetooth|
+|02|https://bit.ly/2XPfF9z |This is a Bluetooth controlled Hydraulic as well as electric based project and help in stacking objects easily|4x 300 rpm geared motor, 10ml syringes, 4x wheels for geared motor, pipes, nuts and bolts|Arduino Uno, Bluetooth module, L298N Dual H bridge,LED Lights, batteries, Breadboard|This hydraulic as well as electric machine helps in the stacking of objects with weight and this can be control by Bluetooth|
+
+![](https://hackster.imgix.net/uploads/attachments/817430/20190211_113034_LwFUpf4BoU.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 ### Frame Crane
 |Sl.no| Website Links| Solutions and state of working principle| List of mechanical components| List of electronic component| Function of the product|
 |-----|--------------|-----------------------------------------|------------------------------|-----------------------------|------------------------|
 |03|htppss//|This is a model of the crane which stacks objects using a frame and it is a wireless machine which makes it very clean model and this can be used only stack on one another only|A frame in which crane moves, Motors which help in horizontal and vertical movement, J channels for grip to hold the object|IR sensors, Arduino, Servo motors, IR transmitters, Bluetooth module, batteries|This machine is used to stack objects on top of other but it cannot stack side by side|
+
+![](https://duino4projects.com/wp-content/uploads/2013/04/Arduino-big-crane-game.jpg)
 
 
 
