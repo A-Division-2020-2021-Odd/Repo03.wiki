@@ -72,7 +72,7 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 
 ![2021-01-17 (4)](https://user-images.githubusercontent.com/76863877/106358641-7dccfc80-6333-11eb-9166-95b6ecc30e41.png)
 
-## 1.7 Sheet Cutter and Stacker
+## 1.7 Sheet Cutter and Stacker:-
 |Sl.no|Website link| Solutions and state of working principle| List of mechanical components| List of electronic components| Function of the product|
 |-----|------------|-----------------------------------------|------------------------------|------------------------------|------------------------|
 |01|https://youtu.be/oeZ_NVYuMmw|A big roll of sheet is drawn by feed rollers and is cut into sheets of equal size by a cutter. Then the sheets are stacked one above the other on a large tray.|Feed rollers, cutters, large trays|Motors, actuators|A roll of sheet is cut into required size and is stacked on one another to form a bundle of sheets|
