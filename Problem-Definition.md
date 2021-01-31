@@ -32,31 +32,33 @@
 
 |Sl.no |List of objectives| User Group| Common, Unique or Contradictory |
 |------|------------------|-----------|---------------------|
-|01|Machine must be light weight| Workers| Unique|
-|02|Maintenance must be easy| Client |Unique|
-|03|Parts should be easily detachable| Client |Unique|
-|04|Requirement of Machine to be durable and maintenance free| Client |Unique|
+|01|How should the machine start?| Workers| Unique|
+|02|what is the shape of matchbox?| Worker |Unique|
+|03|What is weight of match boxes?| Worker |Unique|
+|04|How many years do you use this machine?| Client |Unique|
+|05|Body of machine| Client| Unique|
 
 
 ## 1.4 Constraints of project:-
 |Sl.no| List of constraints| User Group| Common, Unique or Contradictory|
 |-----|--------------------|-----------|------------------|
-|01|Size of the machine should be 1.5x1.5x1.5 foots| Workers |Unique|
-|02|Weight of the machine should not exceed 5 kg| Client |Unique|
-|03|Weight of the product to be lifted is 34 grams| Client| Unique|
-|04|Quantity of box stacked in a minute - 6boxes/9boxes | Workers & Client |Contradictory|
-|05|The Cost of the machine should not exceed Rs.4000/-|Workers & Client|Common|
-|06|The machine should be able to stack the boxes of dimensions 5x4x1 cm| Workers |Unique|
-|07|Shape of the object is cuboid| Workers |Unique|
+|01|What should be the weight of Machine?| Workers |Unique|
+|02|Number of boxes stacked at a time| Worker |Unique|
+|03|size of machine| Worker| Contradictory|
+|04|What is the cost of Machine?|Client |Unique|
+|05|How many match boxes must be stacked in a minute?|Client| Common|
+|06|Number of boxes stacked in a day| Client |Unique|
+|07|How many hours do you run the machine?| Client  |Unique|
 
 
 ## 1.5 Functions of the project:-
 |Sl.no| List of Functions| User Group| Common, Unique or Contradictory|
 |-----|------------------|-----------|---------------------|
-|01|The machine is fully automatic| Client |Unique|
-|02|The system should alert the user after each stack (Beep Sound)|Workers & Client  |Common|
-|03|The stacked objects must be placed in a larger box| Workers & Client |Contradictory|
-|04|The stacking should be done in 3 Rows and 2 Columns| Client |Unique|
+|01|Machine should be portable or fixed?| Workers |Unique|
+|02|Number of rows and column to be staked| Workers| Common|
+|03|What should be done after stacking?| Workers|Contradictory|
+|04|Maintenance of machine| Workers|Unique|
+|05|what must be the notification after stacking?| Workers|Unique|
 
 
 
