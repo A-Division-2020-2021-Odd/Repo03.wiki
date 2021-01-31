@@ -31,7 +31,7 @@
 ## **MORPHOLOGICAL CHART**
 |Functions| Means 1|Means 2|Means 3|Means 4|
 |---------|--------|-------|-------|-------|
-|Move Boxes to stacking section| ![](https://5.imimg.com/data5/SN/TT/MY-2317197/plastic-conveyor-belt-500x500.jpg)| Roller Conveyor| Mechanical push| Heavy duty rake arm|
+|Move Boxes to stacking section|![](https://user-images.githubusercontent.com/76844703/106387876-d9fe5200-6401-11eb-8aa9-d6f22ee76941.jpg)Conveyor Belt| ![](https://user-images.githubusercontent.com/76844703/106387899-f601f380-6401-11eb-981e-12e06a483e80.jpg)Roller Conveyor| ![](https://user-images.githubusercontent.com/76844703/106387923-16ca4900-6402-11eb-9657-99c482588bcb.png)Mechanical Pusher|![](https://user-images.githubusercontent.com/76844703/106388015-9526eb00-6402-11eb-864a-bef8d86535b4.jpg) Heavy duty rake arm|
 |Hold the Boxes| Mechanical arm| Rough Teeth| Grip Belt|
 |Collect the Boxes| Sliding plates| |
 |Count number of boxes| Photo election sensor| Micro switches|
