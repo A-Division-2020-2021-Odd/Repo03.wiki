@@ -13,7 +13,9 @@
 |9|Maintenance of machine| Machine should be Easy to clean, parts must be easily detachable|||**✓**|
 |10|size of machine| The machine must fit in 1.5ft x 1.5ft x 1.5ft||**✓**|
 |11|what must be the notification after stacking?| It must give a beep after each stack|||**✓**|
-
+|12|Body of machine| Body must be safe,there must be no sharp edges|**✓**|
+|13|Number of boxes stacked in a day| Machine must stack around 1000 boxes in a day||**✓**|
+|14|How many match boxes must be stacked in a minute?| Machine must stack around 10boxes per minute||**✓**|
 
 
 ### 1.2 Question and answers with respect to owner(client)
@@ -25,6 +27,7 @@
 |04|How many hours do you run the machine?|The machine must work around 3 hours in a day||**✓**|
 |05|How many years do you use this machine?| The machine must be durable with low maintenance|**✓**|
 |06|Body of machine| Machine body must be hard and durable and look good|**✓**|
+|07|Number of rows and column to be staked| Machine should stack in a format of 2x3|||**✓**|
 
 ## CONSOLIDATION OF OBJECTIVES,CONSTRAINTS&FUNCTIONS:--
 
@@ -36,7 +39,7 @@
 |02|what is the shape of matchbox?| Worker |Unique|
 |03|What is weight of match boxes?| Worker |Unique|
 |04|How many years do you use this machine?| Client |Unique|
-|05|Body of machine| Client| Unique|
+|05|Body of machine| Workers & Client| Contradictory |
 
 
 ## 1.4 Constraints of project:-
@@ -44,10 +47,10 @@
 |-----|--------------------|-----------|------------------|
 |01|What should be the weight of Machine?| Workers |Unique|
 |02|Number of boxes stacked at a time| Worker |Unique|
-|03|size of machine| Worker| Contradictory|
+|03|size of machine| Worker| Unique|
 |04|What is the cost of Machine?|Client |Unique|
-|05|How many match boxes must be stacked in a minute?|Client| Common|
-|06|Number of boxes stacked in a day| Client |Unique|
+|05|How many match boxes must be stacked in a minute?|Worker and Client| Common|
+|06|Number of boxes stacked in a day| Worker and Client |Common|
 |07|How many hours do you run the machine?| Client  |Unique|
 
 
@@ -55,8 +58,8 @@
 |Sl.no| List of Functions| User Group| Common, Unique or Contradictory|
 |-----|------------------|-----------|---------------------|
 |01|Machine should be portable or fixed?| Workers |Unique|
-|02|Number of rows and column to be staked| Workers| Common|
-|03|What should be done after stacking?| Workers|Contradictory|
+|02|Number of rows and column to be staked| Workers and client| Common|
+|03|What should be done after stacking?| Workers|Unique|
 |04|Maintenance of machine| Workers|Unique|
 |05|what must be the notification after stacking?| Workers|Unique|
 
@@ -65,14 +68,12 @@
 ## **Final Problem Definition**
 
 ### Objective
-Design a System for a small scale matchbox industry, which is able to  stack the matchboxes in rows and columns. The machine should be user friendly and parts should be easily detachable and maintenance should be easy.
+Design a Semi Automatic stacking machine which could stack cuboid shaped matchboxes of weight around 35-40gms, the machine should be durable with low maintenance, good looking attractive and safe for user.
 
 ### Constrains
-The machine should not exceed the volume of 27 cubic feet and should be able to stack at least 9 boxes per minute, weight of the machine should not exceed 5 kilograms. the machine should lift at least 50 grams of products. The budget to build it should not exceed Rs. 4000/-. It should work continuously at least for 3 hours.
-
+The machine must not exceed 5kg and it should stack 6 boxes at a time. Size of Machine must be 1.5ft x 1.5ft x 1.5ft,The cost estimation is around Rs4000/- and it must stack 10 boxes per min and 1000 boxes per day. It must work 3 hours in a day.
 ### Functions
-The machine should alert the user after every stack by a beep sound and LED blinking and after stacking each stack it should be placed in a larger box. The stacked objects should be in 3 rows and 2 columns. The objects must be picked from a conveyor belt and placed in a larger box.
-
+The Machine must be portable and it must stack the matchboxes in 2x3(rows x column), it must shift stacked  matchboxes into a large box, Machine must be easy to clean and parts must be easily detachable it should alert the user after stacking.
 
 
 
