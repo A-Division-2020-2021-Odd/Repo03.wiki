@@ -78,6 +78,7 @@ The reverse operation can also be performed using these machines i.e De-Stacking
 |01|https://youtu.be/oeZ_NVYuMmw|A big roll of sheet is drawn by feed rollers and is cut into sheets of equal size by a cutter. Then the sheets are stacked one above the other on a large tray.|Feed rollers, cutters, large trays|Motors, actuators|A roll of sheet is cut into required size and is stacked on one another to form a bundle of sheets|
 
 
+![2021-01-18 (2)](https://user-images.githubusercontent.com/76863877/106373753-beb02a00-63a2-11eb-93ed-8a9b56711661.png)
 
 
 
