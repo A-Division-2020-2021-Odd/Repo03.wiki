@@ -37,4 +37,4 @@
 |Stop the Boxes when row is filled| Flip on Mechanism| Stop gate mechanism| IR sensor/PIR sensor|
 |Arrange  boxes Row and column| Robotic Arm| Rotor | Box Turner|
 |Indicte Process completion| LED/LCD Display | Buzzer| LED light | Text|
-|Machin ON/OFF| Push button| Touch screen (Display)|
+|Machine ON/OFF| Push button| Touch screen (Display)|
