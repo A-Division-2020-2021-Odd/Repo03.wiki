@@ -35,7 +35,7 @@
 |Hold the Boxes|![](https://user-images.githubusercontent.com/76844703/106388327-f69b8980-6403-11eb-96ec-a30b2cf7b804.jpg) Mechanical arm| Rough Teeth| Grip Belt|
 |Collect the Boxes|![](https://user-images.githubusercontent.com/76844703/106388406-6578e280-6404-11eb-929f-7b81db419a04.jpg) Sliding plates| |
 |Count number of boxes|![](https://user-images.githubusercontent.com/76844703/106388581-2d25d400-6405-11eb-8db5-d43aabc5f99c.jpg) Photo election sensor| ![](https://user-images.githubusercontent.com/76844703/106388510-dc15e000-6404-11eb-92ed-df133805ff28.jpg)Micro switches|
-|Stop the Boxes when row is filled| Flip on Mechanism| Stop gate mechanism| IR sensor/PIR sensor|
+|Stop the Boxes when row is filled| ![](https://user-images.githubusercontent.com/76844703/106388638-8a218a00-6405-11eb-9292-c28609bf7b13.jpg)Flip on Mechanism| Stop gate mechanism| ![](https://user-images.githubusercontent.com/76844703/106388737-e7b5d680-6405-11eb-92d6-ca7fc4e3f1a6.jpg)IR sensor/PIR sensor|
 |Arrange  boxes Row and column| Robotic Arm| Rotor | Box Turner|
 |Indicte Process completion| LED/LCD Display | Buzzer| LED light | Text|
 |Machine ON/OFF| Push button| Touch screen (Display)|
