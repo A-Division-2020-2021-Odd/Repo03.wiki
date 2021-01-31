@@ -13,6 +13,7 @@
 |10|Shift them to a large box.|
 # Function Tree
 
+![EDIT OF FUNCTIONAL TREE](https://user-images.githubusercontent.com/76863877/106383633-28edbc80-63ed-11eb-8b2f-7952db8822df.png)
 
 # Function Clustering
 
