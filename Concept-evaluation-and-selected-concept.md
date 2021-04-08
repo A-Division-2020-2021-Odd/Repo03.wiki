@@ -14,3 +14,13 @@
 |3|Time to Stack|6|**+**|Datum|**+**|**++**|**--**|
 |4|Stack Efficiency|5|**-**|Datum|**+**|**--**|**--**
 |5|Ease of Use|8|**-**|Datum|**+**|**+**|**-**|
+|Total points|||-11|Datum|30|6|-20|
+
+## Selecting concept
+
+As we can see concept 1.3 has more positive points as compared to others, because 
+* Safe.
+* It takes less time to stack. 
+* Has better stacking efficiency. 
+* Is easy to use.
+> So concept 1.3 is selected concept to our project.
