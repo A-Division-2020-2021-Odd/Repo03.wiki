@@ -1,0 +1,3 @@
+* We have designed an automatic stacking machine which can stack cuboidal matchboxes, where each matchbox weighs around 35 to 40 grams.  This machine can stack matchboxes up to 3 rows and 3 columns. The machine is light weight, easy to carry and clean. It also is affordable and user friendly. The machine works much efficiently and precisely as it uses advanced technology of sensors which can detect the correct placement of matchboxes and hence stacks the boxes perfectly in a synchronized manner. This machine has low maintenance and is pocket friendly. It doesn't occupy much space.
+
+* This machine can be used in household industry and even in small scale 
